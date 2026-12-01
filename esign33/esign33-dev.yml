@@ -3,7 +3,7 @@ app:
   message: "Hello from eSign 3.3 centralized configuration, we are working on the development environment  "
   version: "3.3-dev"
   signing:
-    max-document-size-mb: 40
+    max-document-size-mb: 70
   environment: "development"
 spring:
   rabbitmq:
