@@ -1,0 +1,11 @@
+
+app:
+  message: "Hello from eSign 3.3 centralized configuration, we are working on the production environment  "
+  version: "3.3-prod"
+  signing:
+    max-document-size-mb: 40
+  environment: "production"
+spring:
+  rabbitmq:
+    username: pocuser
+    password: pocpassword

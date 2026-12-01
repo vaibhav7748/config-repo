@@ -1,0 +1,12 @@
+
+app:
+  message: "Hello from eSign 3.3 centralized configuration, we are working on the stage environment right now  "
+  version: "3.3-stage"
+  signing:
+    max-document-size-mb: 20
+  environment: "stage"
+
+spring:
+  rabbitmq:
+    username: pocuser
+    password: pocpassword
