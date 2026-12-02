@@ -1,3 +1,21 @@
-app:
-  name: esign-2.1
-  info: cdac's simplified digital signature platform with adhaar based ekyc 
+spring:
+  application:
+    name: esign21
+
+  profiles:
+    active: dev
+
+  config:
+    import: configserver:http://localhost:8888
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: pocuser
+    password: pocpassword
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,refresh,busrefresh

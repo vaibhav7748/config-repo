@@ -1,0 +1,19 @@
+
+server:
+  port: 8086
+
+app:
+  service:
+    name: ESign Service 21
+    code: ESIGN-21
+    environment: development
+
+  config:
+    # Refreshable properties
+    message: "Configuration from Git"
+    feature-enabled: true
+    max-retries: 3
+    timeout-ms: 5000
+
+    # Non-refreshable example
+    startup-message: "Loaded during application startup"
