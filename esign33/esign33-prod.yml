@@ -9,3 +9,6 @@ spring:
   rabbitmq:
     username: pocuser
     password: pocpassword
+
+server:
+  port: 8200
