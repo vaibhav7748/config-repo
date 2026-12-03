@@ -8,9 +8,6 @@ spring:
   profiles:
     active: dev
 
-  config:
-    import: configserver:http://localhost:8888
-
   rabbitmq:
     host: localhost
     port: 5672
