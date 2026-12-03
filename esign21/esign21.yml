@@ -6,7 +6,7 @@ spring:
     name: esign21
 
   profiles:
-    active: dev
+    active: default
 
   rabbitmq:
     host: localhost
