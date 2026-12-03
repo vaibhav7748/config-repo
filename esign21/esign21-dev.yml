@@ -17,3 +17,9 @@ app:
 
     # Non-refreshable example
     startup-message: "Loaded during application startup"
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: pocuser
+    password: pocpassword  
