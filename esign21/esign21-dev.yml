@@ -13,7 +13,7 @@ app:
     message: "Configuration from Git"
     feature-enabled: true
     max-retries: 3
-    timeout-ms: 5000
+    timeout-ms: 2000
 
     # Non-refreshable example
     startup-message: "Loaded during application startup"
