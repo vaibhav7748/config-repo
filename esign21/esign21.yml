@@ -3,6 +3,7 @@ server:
 
 spring:
   application:
+   service:
     name: esign21
 
 
