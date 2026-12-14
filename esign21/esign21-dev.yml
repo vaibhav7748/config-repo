@@ -10,7 +10,7 @@ app:
 
   config:
     # Refreshable properties
-    message: "Configuration from Git"
+    message: "Configuration from Git fetched through the config server dynamically"
     feature-enabled: true
     max-retries: 3
     timeout-ms: 8000
@@ -18,8 +18,3 @@ app:
     # Non-refreshable example
     startup-message: "Loaded during application startup and fetched dynamically through the config server successfully"
 
-rabbitmq:
-    host: localhost
-    port: 5672
-    username: pocuser
-    password: pocpassword  
