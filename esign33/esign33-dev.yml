@@ -5,10 +5,7 @@ app:
   signing:
     max-document-size-mb: 70
   environment: "development"
-spring:
-  rabbitmq:
-    username: pocuser
-    password: pocpassword
+
 
 server:
     port: 8083

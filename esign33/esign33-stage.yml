@@ -5,8 +5,3 @@ app:
   signing:
     max-document-size-mb: 20
   environment: "stage"
-
-spring:
-  rabbitmq:
-    username: pocuser
-    password: pocpassword
