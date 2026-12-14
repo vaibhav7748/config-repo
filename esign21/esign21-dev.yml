@@ -16,7 +16,7 @@ app:
     timeout-ms: 8000
 
     # Non-refreshable example
-    startup-message: "Loaded during application startup and fetched dynamically through the config server"
+    startup-message: "Loaded during application startup and fetched dynamically through the config server successfully"
 
 rabbitmq:
     host: localhost
