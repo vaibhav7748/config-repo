@@ -10,10 +10,10 @@ app:
 
   config:
     # Refreshable properties
-    message: "Configuration from Git fetched through the config server dynamically"
+    message: "Configuration from Git fetched through the config server dynamically and loaded into the file by refreshing the beans"
     feature-enabled: true
     max-retries: 3
-    timeout-ms: 8000
+    timeout-ms: 5000
 
     # Non-refreshable example
     startup-message: "Loaded during application startup and fetched dynamically through the config server successfully"
