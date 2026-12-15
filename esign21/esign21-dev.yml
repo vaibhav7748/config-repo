@@ -10,7 +10,7 @@ app:
 
   config:
     # Refreshable properties
-    message: "Configuration from Git fetched through the config server dynamically and loaded into the file"
+    message: "Configuration from Git fetched through the config server dynamically and loaded into the file, kalank nahi ishq hai kajal piya"
     feature-enabled: true
     max-retries: 3
     timeout-ms: 5000
